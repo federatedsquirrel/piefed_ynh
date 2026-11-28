@@ -47,7 +47,7 @@ ram.runtime = "3G"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://codeberg.org/rimu/pyfedi/archive/v1.9.2.tar.gz"
+        url = "https://codeberg.org/rimu/pyfedi/archive/v1.9.3.tar.gz"
         sha256 = "da25471fc0ea505d9c3f56ddbc03a46b4c894bbb73091dfabc60a6c4005a6fdc"
         autoupdate.strategy = "latest_forgejo_release"
 
